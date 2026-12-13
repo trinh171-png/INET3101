@@ -1,0 +1,25 @@
+# Compiled executables
+airline
+server
+client
+
+# Object files
+*.o
+
+# Backup files
+*.bak
+
+# Database files
+*.db
+*.db.*
+
+# Runtime data
+data/
+waitlist.txt
+*.tmp
+
+# Log files
+*.log
+
+# Editor settings
+.vscode/
